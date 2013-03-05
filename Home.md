@@ -1,7 +1,7 @@
 # Welcome to the mageiaAPC wiki!
 currently targeting at the [Rock (8950) board] (http://apc.io/products/rock/)
 *  [pinout diagram](http://apc.io/media/apc/library/8950-A/rock-pinout-diagram.pdf)
-* provide GPIO, SPI, PWM and I2C
+* provide GPIO, SPI, PWM and I2C 
 
 ## ROOT
 
@@ -17,3 +17,6 @@ currently targeting at the [Rock (8950) board] (http://apc.io/products/rock/)
 ## Cross-Compiling
 
 ## [other Linux distro ARM port] (https://github.com/shelandy/mageiaAPC/wiki/other-Linux-on-APC)
+
+## mircro controller IO info
+[APC Rock/Paper GPIO & PWMOUT Register] (https://docs.google.com/file/d/0BxExu4XLThSjVEVtRjJtM3I5NEU/edit?usp=sharing)
