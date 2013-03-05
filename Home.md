@@ -1,6 +1,10 @@
 # Welcome to the mageiaAPC wiki!
 currently targeting at the [Rock (8950) board] (http://apc.io/products/rock/)
 *  [pinout diagram](http://apc.io/media/apc/library/8950-A/rock-pinout-diagram.pdf)
+* * provide GPIO
+* * SPI
+* * PWM
+* * I2C
 * 
 
 ## ROOT
