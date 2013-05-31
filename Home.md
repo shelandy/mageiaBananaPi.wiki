@@ -1,4 +1,5 @@
 # Welcome to the mageiaAPC wiki!
+This project tries to port Mageia Linux to VIA(威盛)'s APC. 
 currently targeting at the [Rock (8950) board] (http://apc.io/products/rock/)
 *  [pinout diagram](http://apc.io/media/apc/library/8950-A/rock-pinout-diagram.pdf)
 * provide GPIO, SPI, PWM and I2C 
