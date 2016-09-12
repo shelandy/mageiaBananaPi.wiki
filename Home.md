@@ -16,6 +16,6 @@ currently targeting at the [M1 board] (http://apc.io/products/rock/)
 
 ## Cross-Compiling
 
-## [other Linux distro ARM port] (https://github.com/shelandy/mageiaAPC/wiki/other-Linux-on-APC)
+## [other Linux distro ARM port] (https://github.com/shelandy/mageiaAPC/wiki/other-Linux-on-Banana-Pi)
 
-## micro controller IO info
+## micro controller I/O info
